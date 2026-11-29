@@ -250,5 +250,7 @@ Staff: kitchen and dock updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
